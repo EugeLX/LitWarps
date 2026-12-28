@@ -1,0 +1,3 @@
+# Spawn locations. Use /setspawn and /setfirstspawn instead of editing them by hand.
+# Do not edit config-ver.
+config-ver: 1

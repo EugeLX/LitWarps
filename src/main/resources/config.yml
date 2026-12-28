@@ -1,0 +1,114 @@
+#     __   _ __ _      __                
+#    / /  (_) /| | /| / /__ ________  ___
+#   / /__/ / __/ |/ |/ / _ `/ __/ _ \(_-<
+#  /____/_/\__/|__/|__/\_,_/_/ / .__/___/
+#                             /_/         
+#
+
+spawn:
+  # Name used for %spawn-name% in /spawn
+  display-name: "Spawn"
+  # Name used for %spawn-name% in /firstspawn
+  first-spawn-display-name: "Tutorial"
+  # Teleports to /setfirstspawn the first time a player joins
+  teleport-on-first-join: true
+  # Teleports to the spawn every time a player joins
+  teleport-on-join: true
+  # Respawns at the spawn when dying without a respawn point
+  teleport-on-respawn: true
+  # Ignores beds and respawn anchors; always respawns at the spawn
+  ignore-respawn-point: true
+  # Settings for /spawn and /firstspawn
+  teleport:
+    # Seconds to wait before teleporting (0 = no wait)
+    delay-seconds: 3
+    # Cancels the teleport if the player moves or takes damage (jumping does not cancel)
+    cancel-on-move: true
+    # Put the GIF in ./LitWarps/animaciones/
+    # Set "animation: []" to disable
+    animation: fenix-warp-transition.gif
+    # Duration in ms or "auto" (uses the GIF duration)
+    animation-duration: auto
+
+    title-delay: "<gold>Taking you to %spawn-name%"
+    subtitle-delay: "<red>Don't move: <white>%seconds%</white>s"
+    title-finish: "<red><bold>Zone</bold>: <green>%spawn-name%"
+    subtitle-finish: "<green>Teleported!"
+    # Sound heard only by the teleporting player
+    # Set "name: []" to disable
+    sound:
+      # Vanilla sound or one from your texture pack (ns:sound)
+      name: entity.enderman.teleport
+      volume: 1.0
+      pitch: 1.0
+      # Delay in ms before the sound plays, counted from the start of the animation
+      delay-ms: 0
+
+warps:
+  # Default values for every warp
+  # You can override these values per warp in warps.yml
+  defaults:
+    delay-seconds: 3
+    cancel-on-move: true
+    animation: fenix-warp-transition.gif
+    animation-duration: auto
+    title-delay: "<gold>Taking you to %warp-name%"
+    subtitle-delay: "<red>Don't move: <white>%seconds%</white>s"
+    title-finish: "<green><gold>%warp-name%"
+    subtitle-finish: []
+    sound:
+      name: entity.enderman.teleport
+      volume: 1.0
+      pitch: 1.0
+      delay-ms: 0
+
+animations:
+  # screen-type: screen used for the transition ("chest" or "dialog")
+  # - dialog: better quality, only on 1.21.6+ clients
+  # - chest: works on 1.20+, but the slot highlight slightly lowers the quality
+  # REQUIRES THE TEXTURE PACK TO BE VISIBLE
+  screen-type: chest
+  # Enables or disables the screen (set in screen-type) shown during the transition
+  menu-screen: true
+  # Enables or disables a full-screen transition drawn with a text entity (stays visible with F1 and F5)
+  # Requires fullscreen-shader: true
+  # REQUIRES THE TEXTURE PACK TO BE VISIBLE
+  world-text: true
+  # Moment of the teleport inside the transition animation (percent)
+  teleport-at-percent: 50
+  # fullscreen-fit: how the image fits the screen.
+  # - cover: fills the screen without deforming (crops the edges that overflow).
+  # - stretch: stretches the image to fit (it may look deformed).
+  fullscreen-fit: cover
+  # hide-inventory-label: hides the word "Inventory" only in the plugin's menu
+  # REQUIRES THE TEXTURE PACK TO BE VISIBLE
+  hide-inventory-label: true
+  # lock-player: fixes the camera and blocks the player's movement while the transition plays
+  lock-player: true
+  # protect-during-teleport: the player takes no damage from the moment the teleport starts
+  # (while the animation plays) until it finishes
+  protect-during-teleport: true
+  # protect-after-teleport-ticks: extra protection against any damage after being teleported
+  # In ticks (20 ticks = 1 second). 0 = disabled
+  protect-after-teleport-ticks: 40
+
+resource-pack:
+  # Generates ./texturepack/litwarps-pack.zip
+  generate: true
+  # menu-gui-width: width of the menu on screen.
+  # If the menu looks cut off at the edges, raise this number.
+  # ONLY NEEDED IF YOU DISABLE THE FULL-SCREEN TRANSITION; OTHERWISE LEAVE IT AS IT IS.
+  menu-gui-width: 480
+  # Keeps pixel-art pixels sharp (false = smooth scaling).
+  pixel-art-scaling: true
+  # fullscreen-shader: makes the menu cover the whole screen (works on 1.20+ through overlays).
+  fullscreen-shader: true
+  # hide-slot-highlight: hides the highlight when hovering over slots in every menu (1.21.6+ only).
+  # Note: it affects all menus; it cannot be hidden only in this one.
+  hide-slot-highlight: false
+
+# Prints plugin warnings and errors to the console. When false the plugin prints nothing.
+debug: false
+
+# Configuration version. Do not edit it: it changes when an update modifies this file.
+config-ver: 1

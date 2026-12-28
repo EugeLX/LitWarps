@@ -1,0 +1,34 @@
+name: LitWarps
+version: ${project.version}
+main: com.litzux.litwarps.LitWarpsPlugin
+api-version: "26.3"
+description: ${project.description}
+website: ${project.url}
+authors:
+  - Litzux Creations
+commands:
+  setspawn:
+    description: Sets the spawn.
+  setfirstspawn:
+    description: Sets the first-join spawn.
+  setwarp:
+    description: Creates or moves a warp.
+    usage: /setwarp <name>
+  delwarp:
+    description: Deletes a warp.
+    usage: /delwarp <name>
+  warp:
+    description: Lists warps or travels to one.
+    aliases: [warps]
+    usage: /warp [name]
+  spawn:
+    description: Travels to the spawn.
+  firstspawn:
+    description: Travels to the first-join spawn.
+  litwarps:
+    description: LitWarps administration.
+    usage: /litwarps <reload|animation-duration>
+permissions:
+  litwarps.admin:
+    description: Allows managing spawns, warps and animations.
+    default: op
