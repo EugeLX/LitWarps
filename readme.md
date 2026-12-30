@@ -1,6 +1,7 @@
 <div align="center">
 
 <h1><b>LITWARPS</b></h1>
+<a href="https://www.spigotmc.org/resources/litwarps.142097/"><img src="https://img.shields.io/badge/SpigotMC-Download-ED8106?logo=spigotmc&logoColor=white" alt="SpigotMC"></a>
 <img src="https://img.shields.io/badge/Minecraft-26.3-brightgreen" alt="Minecraft">
 <a href="https://discord.gg/dJsYMw6htS"><img src="https://img.shields.io/badge/Discord-Support-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-yellow" alt="License"></a>
