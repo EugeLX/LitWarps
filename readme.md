@@ -344,4 +344,4 @@ nether:
 
 <sub>The best experience for both administrators and players.<br>
 Suggestions and bug reports on <a href="https://discord.gg/dJsYMw6htS">Discord</a>.<br>
-Developed by <b>LitzuxCreations</b> 🐦‍🔥</sub>
+Developed by <b>Litzux Creations</b> 🐦‍🔥</sub>
